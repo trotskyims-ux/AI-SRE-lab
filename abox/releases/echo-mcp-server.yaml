@@ -1,0 +1,15 @@
+apiVersion: kagent.dev/v1alpha1
+kind: MCPServer
+metadata:
+  name: echo-mcp-server
+  namespace: kagent
+  labels:
+    kagent.dev/discovery: "disabled"
+spec:
+  deployment:
+    cmd: npx
+    args:
+      - "@muhtalipdede/echo-mcp-server"
+    port: 3000
+  stdioTransport: {}
+  transportType: stdio
